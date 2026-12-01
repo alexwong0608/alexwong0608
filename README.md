@@ -14,7 +14,7 @@ I build quantitative tools for **fixed income and credit markets**: bond pricing
 
 | Project | Description | Stack |
 |---|---|---|
-| [**C++ Derivatives Pricing Library**](https://github.com/alexwong0608/cpp-derivatives-pricer) | Pricing library built from scratch with Python bindings: European/digital options, caplets/floorlets, CDS, quanto options. Finite-difference PDE solvers and Monte Carlo engines. | C++, Python, pybind11 |
+| [**Quanto Option Pricing**](https://github.com/alexwong0608/quanto-option-pricing) | C++ pricers for quanto options via closed form, Monte Carlo, and finite-difference PDE; extended to multi-currency baskets and worst-of digitals. Validated with put-call parity and convergence tests. | C++, Python C API |
 | [**S&P 500 Mean Reversion**](https://github.com/alexwong0608/sp500-mean-reversion) | Formation/trading-period mean-reversion strategy on 2013–2026 S&P 500 data, with transaction costs and out-of-sample testing. | Python, pandas |
 | [**Multivariate ETF Volatility**](https://github.com/alexwong0608/etf-multivariate-volatility) | ETF portfolio volatility forecasting using cointegration filtering, GARCH, and PCA. | Python, statsmodels, arch |
 
